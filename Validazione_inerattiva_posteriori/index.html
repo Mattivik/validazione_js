@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Form di Registrazione</title>
+</head>
+<body>
+
+<h2>Modulo di Registrazione</h2>
+
+<form>
+
+
+    <label>Nome:</label><br>
+    <input type="text"
+           name="nome"
+           required>
+    <br><br>
+
+    <label>Età:</label><br>
+    <input type="number"
+           name="eta"
+           required
+           min="18"
+           max="100">
+    <br><br>
+
+    <label>Password:</label><br>
+    <input type="password"
+           name="password"
+           required>
+    <br><br>
+
+ 
+    <input type="checkbox" name="consenso" required>
+    <label>Acconsento al trattamento dei dati</label>
+    <br><br>
+
+
+    <input type="submit" value="Invia">
+
+</form>
+
+</body>
+</html>
